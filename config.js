@@ -8,10 +8,10 @@
 // save in each browser only.
 window.CLASSPULSE_CONFIG = {
   firebase: {
-    apiKey: "",
-    authDomain: "",
-    projectId: "",
-    appId: "",
+    apiKey: "AIzaSyA9-rd7ZS-LOsyVPWVJT-yIxY4ayiQ0Hpg",
+    authDomain: "newsapp-ce91a.firebaseapp.com",
+    projectId: "newsapp-ce91a",
+    appId: "1:597259312481:web:bb44b6f3aed982127ff920",
   },
   microsoftLogin: false,
 };
