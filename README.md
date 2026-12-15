@@ -9,9 +9,10 @@ files the site serves.
   export), activity builder, reports. Work saves in the teacher's browser.
 - `join.html` student page for live sessions
 
-Live sessions need the ClassPulse live server; on GitHub Pages the Live tab
-says so. Cloud sync turns on when `config.js` holds a Supabase URL and
-publishable key.
+Cloud sync, teacher sign-in and live sessions turn on when `config.js` holds
+the Firebase web config (free Spark plan). Live sessions then run through
+Firestore, so they work here without a server. The security rules and setup
+steps are in the ClassPulse School repository (`firestore.rules`, README).
 
 Demo data only: every student and score shown is fictional.
 
